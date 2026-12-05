@@ -5,23 +5,23 @@ class Markdone < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sharpmist/markdone/releases/download/v0.5.0/t-0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "7c8562bd4d90d64b7bc73d944b6cf6ec14796521b04e9000802bf7c26496c5e0"
+      url "https://github.com/sharpmist/markdone/releases/download/v0.5.1/t-0.5.1-aarch64-apple-darwin.tar.gz"
+      sha256 "847590d82ff2f0f17748eaad10ad5f63600e2661f45b797b8fa5c6c6b64ba895"
     end
     on_intel do
-      url "https://github.com/sharpmist/markdone/releases/download/v0.5.0/t-0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "7e30762aa0d9703b078c18cf42155568d5dbd18b8a4b849fa33c15b30092cbf6"
+      url "https://github.com/sharpmist/markdone/releases/download/v0.5.1/t-0.5.1-x86_64-apple-darwin.tar.gz"
+      sha256 "cc3cd2b5252c7f6cb96b39afa7ab4f8e5f78e25cc98d006b5fbb9aba8bf74bf8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sharpmist/markdone/releases/download/v0.5.0/t-0.5.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "393849cac12334dd2fd97097b6271cb401de91c39f72b5034da8b3ccdc4f1785"
+      url "https://github.com/sharpmist/markdone/releases/download/v0.5.1/t-0.5.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1bb259f988b92c17a88e182de9e5d5c24b0f36205740bb70a506594b992109fc"
     end
     on_intel do
-      url "https://github.com/sharpmist/markdone/releases/download/v0.5.0/t-0.5.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "dc541eff1e794ed085b7a3c5aa20ed3e7c8be7dbbb5cd7e6a31e181b6d4822cf"
+      url "https://github.com/sharpmist/markdone/releases/download/v0.5.1/t-0.5.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "572dca8eeb5d92792054737cd2bf9868a6bb6d744b369e5dd77b7365225b9583"
     end
   end
 
